@@ -12,5 +12,7 @@ You ARE allowed to interact with me! I love having fun interactions!
 
 Sooo... Statuses and their meaning in pony town! Idle - My default, I'll sometimes be off-tab but I at least attempt to check the chat history to see if anything was said. Busy/Do not Disturb - I only really use this for when I'm away from my device... If I leave, I will come back..
 
+Pronouns: She/Her...
+
 So uh.. Thanks for reading for that's all I have!
 ![image](https://github.com/user-attachments/assets/17acbe17-1560-47a0-b567-de540e151517) ![image](https://github.com/user-attachments/assets/a42fca1c-ceb4-456d-872e-388705b5be4e) ![image](https://github.com/user-attachments/assets/c3f0d186-776d-4b7c-b306-730ada1c8063)
